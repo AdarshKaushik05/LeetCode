@@ -1,28 +1,28 @@
+
 class Solution {
 public:
-    vector<vector<int>> ans;
+    void func(int ind, vector<int>& arr, int N,
+              vector<int> ds, vector<vector<int>>& ans) {
 
-    void solve(vector<int>& nums, int index, vector<int>& temp) {
-
-        // Every state is an answer
-        ans.push_back(temp);
-
-        for (int i = index; i < nums.size(); i++) {
-
-            // Take
-            temp.push_back(nums[i]);
-
-            solve(nums, i + 1, temp);
-
-            // Backtrack
-            temp.pop_back();
+        if (ind == N) {
+            ans.push_back(ds);
+            return;
         }
+
+        // Pick the element
+        vector<int> pick = ds;
+        pick.push_back(arr[ind]);
+        func(ind + 1, arr, N, pick, ans);
+
+        // Do-not pick the element
+        func(ind + 1, arr, N, ds, ans);
     }
 
     vector<vector<int>> subsets(vector<int>& nums) {
-        vector<int> temp;
+        vector<vector<int>> ans;
+        vector<int> ds;
 
-        solve(nums, 0, temp);
+        func(0, nums, nums.size(), ds, ans);
 
         return ans;
     }
