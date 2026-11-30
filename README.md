@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/AdarshKaushik05/LeetCode/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/AdarshKaushik05/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/AdarshKaushik05/LeetCode/tree/master/0048-rotate-image) |
+| [0051-n-queens](https://github.com/AdarshKaushik05/LeetCode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/AdarshKaushik05/LeetCode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/AdarshKaushik05/LeetCode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/AdarshKaushik05/LeetCode/tree/master/0066-plus-one) |
@@ -338,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/AdarshKaushik05/LeetCode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/AdarshKaushik05/LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/AdarshKaushik05/LeetCode/tree/master/0040-combination-sum-ii) |
+| [0051-n-queens](https://github.com/AdarshKaushik05/LeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/AdarshKaushik05/LeetCode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/AdarshKaushik05/LeetCode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/AdarshKaushik05/LeetCode/tree/master/0090-subsets-ii) |
@@ -347,4 +349,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/AdarshKaushik05/LeetCode/tree/master/0079-word-search) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/AdarshKaushik05/LeetCode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
